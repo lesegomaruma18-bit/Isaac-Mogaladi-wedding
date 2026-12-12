@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Mogaladi & Isaac | Wedding Programme</title>
+
+<style>
+:root {
+    --cream: #fffaf2;
+    --nude: #f3e5d9;
+    --terracotta: #a65f43;
+    --brown: #684838;
+    --gold: #bd916f;
+    --line: #d9bba5;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 18px 10px 35px;
+    color: var(--brown);
+    background: #eee3d9;
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+.programme {
+    width: 100%;
+    max-width: 900px;
+    margin: auto;
+    padding: 25px;
+    background-color: var(--cream);
+    background-image: url("floral-border.jpg");
+    background-position: center;
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    border: 1px solid #c58b70;
+    box-shadow: 0 10px 30px rgba(85,55,40,0.15);
+    overflow: hidden;
+}
+
+.paper {
+    background: rgba(255,250,242,0.90);
+    border: 1px solid rgba(197,139,112,0.45);
+    padding: 25px;
+}
+
+/* NAVIGATION MENU */
+
+.menu {
+    position: sticky;
+    top: 8px;
+    z-index: 10;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 7px;
+    margin: 0 auto 22px;
+    padding: 10px;
+    background: rgba(255,250,242,0.97);
+    border: 1px solid var(--line);
+    border-radius: 30px;
+    box-shadow: 0 3px 12px rgba(80,50,35,0.10);
+}
+
+.menu a {
+    color: var(--terracotta);
+    text-decoration: none;
+    font-size: 13px;
+    padding: 8px 12px;
+    border-radius: 20px;
+}
+
+.menu a:hover {
+    color: white;
+    background: var(--terracotta);
+}
+
+/* COUPLE IMAGE */
+
+.couple-picture {
+    display: block;
+    width: 100%;
+    max-width: 390px;
+    height: auto;
+    margin: 8px auto 14px;
+    border: 2px solid var(--gold);
+    border-radius: 48% 48% 18px 18px;
+    box-shadow: 0 5px 16px rgba(80,50,35,0.15);
+}
+
+/* COVER */
+
+.kicker {
+    text-align: center;
+    color: #98715b;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-size: 12px;
+    margin-top: 10px;
+}
+
+h1 {
+    margin: 7px 0 0;
+    color: var(--terracotta);
+    text-align: center;
+    font-size: clamp(38px, 8vw, 64px);
+    font-weight: normal;
+    font-style: italic;
+}
+
+.ampersand {
+    text-align: center;
+    color: var(--gold);
+    font-size: 30px;
+    font-style: italic;
+}
+
+.subtitle {
+    text-align: center;
+    margin: 12px 0;
+    color: #8d6a55;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-size: 13px;
+}
+
+.flower-divider {
+    text-align: center;
+    color: #b87959;
+    letter-spacing: 7px;
+    margin: 18px 0;
+    font-size: 20px;
+}
+
+/* BIBLE VERSE */
+
+.verse {
+    max-width: 620px;
+    margin: 22px auto;
+    padding: 15px 12px;
+    text-align: center;
+    line-height: 1.7;
+    font-style: italic;
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+}
+
+.verse strong {
+    display: block;
+    margin-top: 7px;
+    color: var(--terracotta);
+    font-size: 12px;
+    letter-spacing: 2px;
+    font-style: normal;
+}
+
+/* PROGRAMME SECTIONS */
+
+.section-title {
+    margin: 25px 0 5px;
+    text-align: center;
+    color: var(--terracotta);
+    font-size: 29px;
+    font-weight: normal;
+    font-style: italic;
+}
+
+.part-heading {
+    max-width: 650px;
+    margin: 24px auto 14px;
+    padding: 11px;
+    text-align: center;
+    color: var(--cream);
+    background: var(--terracotta);
+    border-radius: 28px;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-size: 14px;
+}
+
+.programme-list {
+    max-width: 680px;
+    margin: 0 auto;
+}
+
+.item {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    padding: 10px 3px;
+    border-bottom: 1px dotted #d8c1b1;
+    font-size: 16px;
+    line-height: 1.45;
+}
+
+.number {
+    min-width: 27px;
+    color: var(--terracotta);
+    font-weight: bold;
+}
+
+.item-name {
+    flex: 1;
+}
+
+.person {
+    color: #92715d;
+    font-size: 14px;
+    font-style: italic;
+    text-align: right;
+}
+
+/* LUNCH AND FOOD MENU */
+
+.lunch-menu-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 15px;
+    max-width: 680px;
+    margin: 28px auto;
+}
+
+.lunch-card,
+.food-card {
+    flex: 1;
+    padding: 20px 14px;
+    text-align: center;
+    background: #f3e5d9;
+    border: 1px solid var(--gold);
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(80,50,35,0.08);
+}
+
+.lunch-card h3,
+.food-card h3 {
+    color: var(--terracotta);
+    font-size: 23px;
+    font-weight: normal;
+    font-style: italic;
+    margin: 5px 0 14px;
+}
+
+.lunch-card p,
+.food-card p {
+    color: var(--brown);
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 7px 0;
+}
+
+.card-flower {
+    color: #b87959;
+    font-size: 19px;
+    margin-bottom: 8px;
+}
+
+.food-category {
+    color: var(--terracotta);
+    font-weight: bold;
+    font-size: 13px;
+    margin-top: 12px;
+}
+
+/* THANK YOU */
+
+.closing {
+    max-width: 620px;
+    margin: 34px auto 8px;
+    padding: 22px 10px 8px;
+    border-top: 1px solid var(--line);
+    text-align: center;
+    line-height: 1.8;
+}
+
+.closing h2 {
+    margin: 5px 0 10px;
+    color: var(--terracotta);
+    font-size: 32px;
+    font-weight: normal;
+    font-style: italic;
+}
+
+.bottom-decoration {
+    margin-top: 18px;
+    color: #b87959;
+    letter-spacing: 8px;
+}
+
+/* MOBILE PHONE DISPLAY */
+
+section {
+    scroll-margin-top: 90px;
+}
+
+@media (max-width: 560px) {
+    body {
+        padding: 8px 5px 20px;
+    }
+
+    .programme {
+        padding: 8px;
+    }
+
+    .paper {
+        padding: 10px;
+    }
+
+    .menu {
+        gap: 2px;
+        padding: 7px 4px;
+    }
+
+    .menu a {
+        font-size: 11px;
+        padding: 7px 8px;
+    }
+
+    .item {
+        gap: 6px;
+        font-size: 14px;
+    }
+
+    .number {
+        min-width: 22px;
+    }
+
+    .person {
+        font-size: 12px;
+    }
+
+    .lunch-menu-container {
+        flex-direction: column;
+    }
+}
+
+/* PRINT SETTINGS */
+
+@media print {
+    body {
+        padding: 0;
+        background: white;
+    }
+
+    .programme {
+        width: 100%;
+        box-shadow: none;
+    }
+
+    .menu {
+        position: static;
+        box-shadow: none;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<main class="programme">
+<div class="paper">
+
+<!-- NAVIGATION MENU -->
+
+<nav class="menu">
+    <a href="#home">Home</a>
+    <a href="#verse">Our Verse</a>
+    <a href="#part-one">Part One</a>
+    <a href="#part-two">Part Two</a>
+    <a href="#food-menu">Food Menu</a>
+    <a href="#thank-you">Thank You</a>
+</nav>
+
+<!-- WEDDING COVER -->
+
+<header id="home">
+
+    <img
+        class="couple-picture"
+        src="mogaladi_isaac_couple_illustration.png"
+        alt="Bride and groom illustration">
+
+    <div class="kicker">
+        Together with their families
+    </div>
+
+    <h1>Mogaladi</h1>
+    <div class="ampersand">&amp;</div>
+    <h1>Isaac</h1>
+
+    <div class="subtitle">
+        Wedding Celebration
+    </div>
+
+    <div class="flower-divider">
+        ❀ ─── ✧ ─── ❀
+    </div>
+
+</header>
+
+<!-- BIBLE VERSE -->
+
+<section id="verse" class="verse">
+
+    “And now these three remain:
+    faith, hope and love.
+    But the greatest of these is love.”
+
+    <strong>1 CORINTHIANS 13:13</strong>
+
+</section>
+
+<!-- PART ONE -->
+
+<section id="part-one">
+
+    <h2 class="section-title">
+        Order of the Day
+    </h2>
+
+    <div class="flower-divider">
+        ❀ ✧ ❀
+    </div>
+
+    <div class="part-heading">
+        Part One
+    </div>
+
+    <div class="programme-list">
+
+        <div class="item">
+            <span class="number">1.</span>
+            <span class="item-name">Opening Prayer</span>
+            <span class="person">Moruti</span>
+        </div>
+
+        <div class="item">
+            <span class="number">2.</span>
+            <span class="item-name">Matrimonial Service</span>
+        </div>
+
+        <div class="item">
+            <span class="number">3.</span>
+            <span class="item-name">Photoshoot</span>
+        </div>
+
+    </div>
+</section>
+
+<!-- PART TWO -->
+
+<section id="part-two">
+
+    <div class="part-heading">
+        Part Two
+    </div>
+
+    <div class="programme-list">
+
+        <div class="item">
+            <span class="number">1.</span>
+            <span class="item-name">Welcoming of Guests</span>
+        </div>
+
+        <div class="item">
+            <span class="number">2.</span>
+            <span class="item-name">Purpose of the Day</span>
+        </div>
+
+        <div class="item">
+            <span class="number">3.</span>
+            <span class="item-name">Words by Uncle and Aunt</span>
+        </div>
+
+        <div class="item">
+            <span class="number">4.</span>
+            <span class="item-name">Words by Neighbour</span>
+        </div>
+
+        <div class="item">
+            <span class="number">5.</span>
+            <span class="item-name">Words by In-laws</span>
+
+    </div>
+
+    <div class="item">
+    <span class="number">6.</span>
+    <span class="item-name">Lunch</span>
+</div>
+
+    <!-- DECORATED FOOD MENU -->
+
+    <div class="food-card" id="food-menu">
+
+        <div class="card-flower">❀ ✧ ❀ ✧ ❀</div>
+
+        <h3>Our Wedding Menu</h3>
+
+        <p class="menu-subtitle">
+            A little something prepared with love
+        </p>
+
+        <div class="menu-divider">✧ ❀ ✧</div>
+
+        <p class="food-category">STARTER</p>
+        <p>To be announced</p>
+
+        <p class="food-category">MAIN COURSE</p>
+        <p>To be announced</p>
+
+        <p class="food-category">SIDE DISHES</p>
+        <p>To be announced</p>
+
+        <p class="food-category">DESSERT</p>
+        <p>To be announced</p>
+
+        <p class="food-category">DRINKS</p>
+        <p>To be announced</p>
+
+        <div class="card-flower">❀ ✧ ❀ ✧ ❀</div>
+
+    </div>
+
+</div>
+
+    <!-- REMAINING PROGRAMME -->
+
+    <div class="programme-list">
+
+        <div class="item">
+            <span class="number">7.</span>
+            <span class="item-name">Words by Siblings</span>
+            </div>
+
+        <div class="item">
+            <span class="number">8.</span>
+            <span class="item-name">Words by Friend</span>
+          
+        </div>
+
+        <div class="item">
+            <span class="number">9.</span>
+            <span class="item-name">Words by Colleague</span>
+ 
+        </div>
+
+        <div class="item">
+            <span class="number">10.</span>
+            <span class="item-name">Words by the Bride</span>
+        </div>
+
+        <div class="item">
+            <span class="number">11.</span>
+            <span class="item-name">Toast and Cake Cutting</span>
+        </div>
+
+        <div class="item">
+            <span class="number">12.</span>
+            <span class="item-name">Closing Prayer</span>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- THANK YOU MESSAGE -->
+
+<section id="thank-you" class="closing">
+
+    <div class="flower-divider">
+        ❀ ✧ ❀
+    </div>
+
+    <h2>Thank You</h2>
+
+    Thank you for sharing in this
+    beautiful celebration of love
+    and the beginning of a new journey together.
+
+    <br>
+
+    May love, joy and God's blessings
+    remain with you always.
+
+    <div class="bottom-decoration">
+        ❀ ♥ ❀
+    </div>
+
+</section>
+
+</div>
+</main>
+
+</body>
+</html>
